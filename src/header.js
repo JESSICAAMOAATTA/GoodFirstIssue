@@ -1,6 +1,6 @@
 import React from "react";
 import "./header.css";
-
+import { IssueLabel } from "./IssueRow";
 export function Header() {
   return (
     <React.Fragment>
